@@ -1,0 +1,40 @@
+import { Post } from '../types';
+
+export const INITIAL_POSTS: Post[] = [
+  {
+    id: "1",
+    username: "@john_doe",
+    caption: "Morning Vibes 🌅",
+    audioUri: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+    audioName: "SoundHelix Song 1",
+    coverUri: "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=800&q=80",
+    likes: 42,
+    isLiked: false,
+    isCommented: false,
+    isShared: false,
+  },
+  {
+    id: "2",
+    username: "@jane_music",
+    caption: "Lo-fi Study Session 📚",
+    audioUri: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+    audioName: "SoundHelix Song 2",
+    coverUri: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80",
+    likes: 89,
+    isLiked: false,
+    isCommented: false,
+    isShared: false,
+  },
+  {
+    id: "3",
+    username: "@beatmaker99",
+    caption: "New Drop 🔥",
+    audioUri: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+    audioName: "SoundHelix Song 3",
+    coverUri: "https://images.unsplash.com/photo-1459749411177-042180ce673c?w=800&q=80",
+    likes: 120,
+    isLiked: false,
+    isCommented: false,
+    isShared: false,
+  },
+];
